@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Your Professional Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white font-sans">
+
+    <div class="max-w-2xl mx-auto my-10 p-8 bg-slate-800 rounded-2xl shadow-2xl border border-slate-700">
+        <h2 class="text-3xl font-extrabold text-center mb-2 bg-gradient-to-r from-blue-400 to-indigo-500 bg-clip-text text-transparent">Build Your Portfolio</h2>
+        <p class="text-center text-slate-400 mb-8">Fill the details below and get your live animated link instantly!</p>
+
+        <form action="/create" method="POST" enctype="multipart/form-data" class="space-y-5">
+            <div>
+                <label class="block text-sm font-medium text-slate-300">Full Name</label>
+                <input type="text" name="full_name" required class="w-full mt-1 p-3 bg-slate-900 border border-slate-700 rounded-lg focus:outline-none focus:border-indigo-500">
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium text-slate-300">Business / Brand Name (e.g., Om Events)</label>
+                <input type="text" name="business_name" required class="w-full mt-1 p-3 bg-slate-900 border border-slate-700 rounded-lg focus:outline-none focus:border-indigo-500">
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium text-slate-300">Tagline / Professional Title</label>
+                <input type="text" name="tagline" placeholder="e.g., Best Event Management & Decoration" required class="w-full mt-1 p-3 bg-slate-900 border border-slate-700 rounded-lg focus:outline-none focus:border-indigo-500">
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium text-slate-300">Short Bio / About You</label>
+                <textarea name="bio" rows="3" required class="w-full mt-1 p-3 bg-slate-900 border border-slate-700 rounded-lg focus:outline-none focus:border-indigo-500"></textarea>
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium text-slate-300">Skills / Services (Comma separated)</label>
+                <input type="text" name="skills" placeholder="Stage Decoration, Birthday Planning, Lighting" required class="w-full mt-1 p-3 bg-slate-900 border border-slate-700 rounded-lg focus:outline-none focus:border-indigo-500">
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium text-slate-300">WhatsApp Number (with country code, e.g., 919876543210)</label>
+                <input type="text" name="whatsapp" required class="w-full mt-1 p-3 bg-slate-900 border border-slate-700 rounded-lg focus:outline-none focus:border-indigo-500">
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium text-slate-300">Profile Photo / Logo</label>
+                <input type="file" name="photo" accept="image/*" required class="w-full mt-1 p-2 bg-slate-900 border border-slate-700 rounded-lg text-slate-400 file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-indigo-600 file:text-white hover:file:bg-indigo-700">
+            </div>
+
+            <button type="submit" class="w-full py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-lg transition duration-300 shadow-lg">Generate Portfolio Preview</button>
+        </form>
+    </div>
+
+</body>
+</html>
